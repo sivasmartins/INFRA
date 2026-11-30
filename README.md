@@ -1,10 +1,8 @@
-# \### Miscellaneous Scripts
+## Miscellaneous Scripts
 
-# \#### Languages
+### Languages
 
-# \- .bat
-
-# \- .php
-
-# \- .sh
+- .bat
+- .php
+- .sh
 
